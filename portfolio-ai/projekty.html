@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projekty | Szymon Leśniak: AI i automatyzacje</title>
+    <meta name="description" content="Portfolio Szymona Leśniaka: automatyzacje w Power Automate, głosowy agent AI do Claude Code, systemy zapisów online z automatycznymi przypomnieniami i strony budowane przez AI z ankiety." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="Projekty | Szymon Leśniak: AI i automatyzacje" />
+    <meta property="og:description" content="Portfolio Szymona Leśniaka: automatyzacje w Power Automate, głosowy agent AI do Claude Code, systemy zapisów online z automatycznymi przypomnieniami i strony budowane przez AI z ankiety." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#111113" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet" /></noscript>
+    <link rel="stylesheet" href="css/style.css" />
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="Szymon, strona główna">
+          <span class="logo-mark" aria-hidden="true">S</span>
+          <span class="logo-text">Szymon<span class="logo-dot">.</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Główna nawigacja">
+          <ul>
+            <li><a href="index.html">Start</a></li>
+            <li><a href="projekty.html" aria-current="page">Projekty</a></li>
+          </ul>
+          <a class="btn btn-primary btn-sm" href="index.html#kontakt">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero" aria-labelledby="page-title">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="blob blob-1"></span>
+          <span class="blob blob-2"></span>
+          <div class="hero-grid"></div>
+        </div>
+        <div class="container">
+          <div class="section-head">
+            <h1 id="page-title" data-hero style="--d: 1">Projekty</h1>
+            <p class="lead" data-reveal style="--d: 2">Każdy projekt zbudowałem z AI, od pomysłu do działającej wersji. Przy każdym piszę prostym językiem, co robi, w czym pomogło AI i co sprawdziłem sam.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tight" aria-label="Lista projektów">
+        <div class="container">
+          <!--
+            JEDNA KARTA = jeden <article>. Przycisk data-open="projekt-1"
+            otwiera okno <dialog id="projekt-1"> niżej na stronie.
+            Obraz: zamień <div class="media-ph">…</div> na
+            <img class="media" src="assets/img/projekt-1.webp" alt="Opis zrzutu" loading="lazy" width="1600" height="1000">
+          -->
+          <div class="projects-grid">
+            <!-- PROJEKT 1 -->
+            <article class="project-card glass" data-reveal style="--d: 0">
+              <img class="media" src="assets/img/projekt-1-przeplyw-800.jpg" srcset="assets/img/projekt-1-przeplyw-800.jpg 800w, assets/img/projekt-1-przeplyw.jpg 1536w" sizes="(max-width: 960px) 100vw, 920px" alt="Przepływ w Power Automate: nowa odpowiedź z formularza, utworzenie elementu na liście SharePoint i warunek wysyłający e-mail" width="1536" height="688" loading="lazy" />
+              <div class="project-body">
+                <p class="project-num">Projekt 01</p>
+                <h2 class="h3-like">Automatyzacje w Power Automate</h2>
+                <ul class="tags" aria-label="Narzędzia"><li>Power Automate</li><li>Microsoft Forms</li><li>SharePoint</li><li>Outlook</li></ul>
+                <ol class="pse">
+                  <li><b>Cel</b><span>Zebrać zgłoszenia IT w jednym miejscu i nie przegapić pilnych.</span></li>
+                  <li><b>Rozwiązanie</b><span>Dwa przepływy: rejestr zgłoszeń IT (Forms, SharePoint, Outlook) i ankieta z warunkiem.</span></li>
+                  <li><b>Efekt</b><span>Zgłoszenia trafiają na listę same, pilne uruchamiają e-mail. Drugi przepływ zbudowałem od zera.</span></li>
+                </ol>
+                <div class="project-actions">
+                  <button class="btn btn-primary btn-sm" type="button" data-open="projekt-1">Szczegóły</button>
+                </div>
+              </div>
+            </article>
+            <!-- PROJEKT JAREK -->
+            <article class="project-card glass" data-reveal style="--d: 0">
+              <img class="media" src="assets/img/projekt-jarek-800.jpg" srcset="assets/img/projekt-jarek-800.jpg 800w, assets/img/projekt-jarek.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Panel asystenta Jarek: kula stanu, raport z wykonanej pracy i prośba o zgodę na usunięcie folderu" width="1280" height="800" loading="lazy" />
+              <div class="project-body">
+                <p class="project-num">Projekt 02</p>
+                <h2 class="h3-like">Jarek: głosowy agent AI do Claude Code</h2>
+                <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>Node.js</li><li>Gemini Live</li><li>JavaScript</li></ul>
+                <ol class="pse">
+                  <li><b>Cel</b><span>Zlecać pracę na komputerze głosem, także gdy nie siedzę przy biurku.</span></li>
+                  <li><b>Rozwiązanie</b><span>Most między przeglądarką a Claude Code i agent głosowy, który rozmawia po polsku i opowiada, co zostało zrobione.</span></li>
+                  <li><b>Efekt</b><span>Działa na moim komputerze: polecenia głosem lub tekstem, podgląd pracy na żywo i zgody na ważne rzeczy jednym słowem. Projekt cały czas rozwijam.</span></li>
+                </ol>
+                <div class="project-actions">
+                  <button class="btn btn-primary btn-sm" type="button" data-open="projekt-jarek">Szczegóły</button>
+                </div>
+              </div>
+            </article>
+            <!-- PROJEKT REZERWACJE -->
+            <article class="project-card glass" data-reveal style="--d: 0">
+              <img class="media" src="assets/img/projekt-rezerwacje-kalendarz-800.jpg" srcset="assets/img/projekt-rezerwacje-kalendarz-800.jpg 800w, assets/img/projekt-rezerwacje-kalendarz.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Panel salonu: kalendarz dnia z kolumną na każdą osobę i fikcyjnymi wizytami" width="1280" height="800" loading="lazy" />
+              <div class="project-body">
+                <p class="project-num">Projekt 03</p>
+                <h2 class="h3-like">System rezerwacji dla salonów</h2>
+                <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vercel</li><li>Resend</li><li>Playwright</li></ul>
+                <ol class="pse">
+                  <li><b>Cel</b><span>Zbudować własny system do umawiania wizyt, który można skonfigurować dla dowolnego salonu.</span></li>
+                  <li><b>Rozwiązanie</b><span>Umawianie wizyt online na stronie salonu, potwierdzenia i przypomnienia e-mail i SMS oraz panel z kalendarzem, usługami, grafikiem i ustawieniami.</span></li>
+                  <li><b>Efekt</b><span>System działa publicznie na 3 fikcyjnych salonach. Baza nie dopuszcza dwóch wizyt w tym samym terminie, a całość sprawdzają testy automatyczne i moje testy ręczne, także na telefonie i w Safari.</span></li>
+                </ol>
+                <div class="project-actions">
+                  <button class="btn btn-primary btn-sm" type="button" data-open="projekt-rezerwacje">Szczegóły</button>
+                  <a class="btn btn-ghost btn-sm" href="https://szymonlesniak244.github.io/strony-salonow/lawenda/index.html#rezerwacja">Umów testową wizytę</a>
+                </div>
+              </div>
+            </article>
+            <!-- PROJEKT ORCZYKAPP -->
+            <article class="project-card glass" data-reveal style="--d: 0">
+              <img class="media" src="assets/img/projekt-orczykapp-800.jpg" srcset="assets/img/projekt-orczykapp-800.jpg 800w, assets/img/projekt-orczykapp.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Zapis na lekcję w fikcyjnej szkółce narciarskiej: liczba osób, narty lub snowboard, rok urodzenia i poziom jazdy" width="1280" height="800" loading="lazy" />
+              <div class="project-body">
+                <p class="project-num">Projekt 04</p>
+                <h2 class="h3-like">OrczykApp: zapisy na lekcje w szkółkach narciarskich</h2>
+                <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Resend</li><li>SMSAPI</li><li>Vercel</li></ul>
+                <ol class="pse">
+                  <li><b>Cel</b><span>Ułatwić małym szkółkom narciarskim zapisy na lekcje. Znam je od środka, bo od 2023 roku pracuję jako instruktor.</span></li>
+                  <li><b>Rozwiązanie</b><span>Klient podaje, kto jedzie i jak jeździ, a system pokazuje tylko pasujące lekcje. Szkółka ma panel z kalendarzem i obecnością.</span></li>
+                  <li><b>Efekt</b><span>Działa publicznie na fikcyjnej szkółce demo. Przypomnienia e-mail i SMS z prośbą o potwierdzenie przyjazdu wychodzą same.</span></li>
+                </ol>
+                <div class="project-actions">
+                  <button class="btn btn-primary btn-sm" type="button" data-open="projekt-orczykapp">Szczegóły</button>
+                  <a class="btn btn-ghost btn-sm" href="https://orczykapp.vercel.app/szkolka-narciarska-przykladowa/rezerwacja">Zapisz się na testową lekcję</a>
+                </div>
+              </div>
+            </article>
+            <!-- PROJEKT 2 -->
+            <article class="project-card glass" data-reveal style="--d: 0">
+              <img class="media" src="assets/img/projekt-2-lawenda-800.jpg" srcset="assets/img/projekt-2-lawenda-800.jpg 800w, assets/img/projekt-2-lawenda.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Strona testowa salonu fryzjerskiego: duży nagłówek, przyciski „Umów wizytę” i „Zobacz cennik” oraz zdjęcie w kształcie kapsuły" width="1280" height="800" loading="lazy" />
+              <div class="project-body">
+                <p class="project-num">Projekt 05</p>
+                <h2 class="h3-like">Strony dla salonów z ankiety</h2>
+                <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>HTML/CSS</li><li>JSON</li></ul>
+                <ol class="pse">
+                  <li><b>Cel</b><span>Szybko tworzyć lekkie strony dla małych salonów.</span></li>
+                  <li><b>Rozwiązanie</b><span>Ankieta dla klienta, moje zasady dla AI i kalendarz wizyt.</span></li>
+                  <li><b>Efekt</b><span>3 strony testowe z działającym umawianiem wizyt.</span></li>
+                </ol>
+                <div class="project-actions">
+                  <button class="btn btn-primary btn-sm" type="button" data-open="projekt-2">Szczegóły</button>
+                  <a class="btn btn-ghost btn-sm" href="https://szymonlesniak244.github.io/strony-salonow/">Zobacz strony</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="projects-note" data-reveal>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /></svg>
+            Dane w projektach są fikcyjne albo zanonimizowane. Nie pokazuję danych prawdziwych klientów.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-tight" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta glass" data-reveal>
+            <h2 id="cta-title">Chętnie pokażę projekty <span class="gradient-text">na rozmowie</span></h2>
+            <p class="lead">Pokażę, jak działają, i opowiem, czego się przy nich nauczyłem.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="index.html#kontakt">
+                Skontaktuj się
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ OKNA ZE SZCZEGÓŁAMI PROJEKTÓW ============ -->
+    <dialog class="modal" id="projekt-rezerwacje" aria-labelledby="projekt-rezerwacje-title">
+      <button class="modal-close" type="button" data-close aria-label="Zamknij szczegóły projektu">✕</button>
+      <img class="media" src="assets/img/projekt-rezerwacje-kalendarz-800.jpg" srcset="assets/img/projekt-rezerwacje-kalendarz-800.jpg 800w, assets/img/projekt-rezerwacje-kalendarz.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Panel salonu: kalendarz dnia z kolumną na każdą osobę i fikcyjnymi wizytami" width="1280" height="800" loading="lazy" />
+      <div class="modal-body">
+        <div>
+          <p class="project-num">Projekt 03</p>
+          <h2 id="projekt-rezerwacje-title">System rezerwacji dla salonów</h2>
+        </div>
+        <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vercel</li><li>Resend</li><li>Playwright</li></ul>
+        <div class="pse-grid">
+          <div class="pse-block"><h3>Cel</h3><p>Zbudować własny system do umawiania wizyt, który można skonfigurować dla dowolnego salonu.</p></div>
+          <div class="pse-block"><h3>Rozwiązanie</h3><p>Umawianie wizyt online na stronie salonu, potwierdzenia i przypomnienia e-mail i SMS oraz panel z kalendarzem, usługami, grafikiem i ustawieniami.</p></div>
+          <div class="pse-block"><h3>Efekt</h3><p>System działa publicznie na 3 fikcyjnych salonach. Baza nie dopuszcza dwóch wizyt w tym samym terminie, a całość sprawdzają testy automatyczne i moje testy ręczne, także na telefonie i w Safari.</p></div>
+        </div>
+        <figure class="modal-figure">
+          <img src="assets/img/projekt-rezerwacje-rezerwacja.jpg" alt="Umawianie wizyty: wybór osoby, dnia i godziny wizyty" width="1280" height="800" loading="lazy" />
+          <figcaption>Umawianie wizyty: klient wybiera usługę, osobę, dzień i godzinę.</figcaption>
+        </figure>
+        <figure class="modal-figure">
+          <img src="assets/img/projekt-rezerwacje-zespol.jpg" alt="Panel salonu: lista zespołu ze stanowiskami i godzinami pracy" width="1280" height="800" loading="lazy" />
+          <figcaption>Panel salonu: zespół i godziny pracy. Wszystkie dane są fikcyjne.</figcaption>
+        </figure>
+        <div>
+          <h3>Przebieg krok po kroku</h3>
+          <ol class="steps-list"><li>Podzieliłem system na części: salony, umawianie wizyt, powiadomienia, panel i osadzenie na stronie.</li><li>Każdą część najpierw spisałem z AI jako plan: co ma robić i po czym poznam, że działa.</li><li>Claude Code budował część po części, a ja zatwierdzałem każdą po sprawdzeniu.</li><li>Testy: automatyczne testy kodu, bazy danych i przeglądarki (telefon, komputer, Safari) oraz moje testy ręczne.</li><li>Zabezpieczenia przed nadużyciami: ochrona formularza przed botami, limit zapisów i zapis wizyt tylko przez serwer.</li><li>Wersja na żywo na Vercelu, osadzona na 3 stronach salonów, z przypomnieniami e-mail i SMS (w salonach demo SMS-y są wyłączone).</li></ol>
+        </div>
+        <div>
+          <h3>Rola AI i moja weryfikacja</h3>
+          <p>Kod pisze Claude Code. Ja ustalam, co system ma robić, podejmuję decyzje, testuję na telefonie i zgłaszam poprawki. Przykład: podczas mojego testu na żywo zapis wizyty zwrócił błąd. Zgłosiłem go, przyczyną był brak uprawnienia w bazie danych, a po poprawce sprawdziłem jeszcze raz: wizyta się zapisała. Pierwsza wersja przewijania do kolejnego kroku umawiania wizyty wyglądała źle, więc zleciłem zmianę na płynną, taką jak w menu strony.</p>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-primary" href="https://szymonlesniak244.github.io/strony-salonow/lawenda/index.html#rezerwacja">Wypróbuj w Lawendzie</a>
+          <a class="btn btn-ghost" href="https://szymonlesniak244.github.io/strony-salonow/luna/rezerwacja.html">Wypróbuj w Lunie</a>
+          <a class="btn btn-ghost" href="https://szymonlesniak244.github.io/strony-salonow/kotwica/rezerwacja.html">Wypróbuj w Kotwicy</a>
+          <button class="btn btn-ghost" type="button" data-close>Zamknij</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="modal" id="projekt-jarek" aria-labelledby="projekt-jarek-title">
+      <button class="modal-close" type="button" data-close aria-label="Zamknij szczegóły projektu">✕</button>
+      <img class="media" src="assets/img/projekt-jarek-800.jpg" srcset="assets/img/projekt-jarek-800.jpg 800w, assets/img/projekt-jarek.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Panel asystenta Jarek: kula stanu, raport z wykonanej pracy i prośba o zgodę na usunięcie folderu z przyciskami Pozwól i Odmów" width="1280" height="800" loading="lazy" />
+      <div class="modal-body">
+        <div>
+          <p class="project-num">Projekt 02</p>
+          <h2 id="projekt-jarek-title">Jarek: głosowy agent AI do Claude Code</h2>
+        </div>
+        <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>Node.js</li><li>Gemini Live</li><li>JavaScript</li></ul>
+        <div class="pse-grid">
+          <div class="pse-block"><h3>Cel</h3><p>Zlecać pracę na komputerze głosem, np. w trakcie gotowania albo poza domem, i słyszeć, co zostało zrobione.</p></div>
+          <div class="pse-block"><h3>Rozwiązanie</h3><p>Serwer w Node.js uruchamia Claude Code i przekazuje mu polecenia. Panel w przeglądarce działa na telefonie, a agent głosowy Gemini Live rozmawia po polsku i opowiada raporty z pracy.</p></div>
+          <div class="pse-block"><h3>Efekt</h3><p>Działa na moim komputerze i cały czas go rozwijam. Następny krok to dostęp z telefonu poza domem przez bezpieczne połączenie.</p></div>
+        </div>
+        <div>
+          <h3>Co już działa</h3>
+          <ol class="steps-list"><li>Polecenia pisane albo dyktowane, także w rozmowie głosowej, której można przerwać w każdej chwili.</li><li>Podgląd na bieżąco: co Claude czyta, edytuje i uruchamia.</li><li>Zgody: proste rzeczy przechodzą same, a usuwanie plików, nieodwracalne zmiany w gicie i ustawienia systemu zawsze czekają na moje „tak”.</li><li>Przycisk Stop przerywa pracę, a historia rozmowy zostaje po restarcie.</li><li>Klucz API zostaje na komputerze, przeglądarka nigdy go nie widzi.</li></ol>
+        </div>
+        <div>
+          <h3>Rola AI i moja praca</h3>
+          <p>Kod pisze Claude Code. Ja wymyśliłem, jak asystent ma działać, ustaliłem zasady zgód i sposób mówienia agenta, a każdą wersję sprawdzałem w prawdziwych rozmowach i zgłaszałem poprawki. Kod jest w prywatnym repozytorium, chętnie pokażę go na rozmowie.</p>
+        </div>
+        <div class="project-actions">
+          <button class="btn btn-ghost" type="button" data-close>Zamknij</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="modal" id="projekt-1" aria-labelledby="projekt-1-title">
+      <button class="modal-close" type="button" data-close aria-label="Zamknij szczegóły projektu">✕</button>
+      <img class="media" src="assets/img/projekt-1-przeplyw-800.jpg" srcset="assets/img/projekt-1-przeplyw-800.jpg 800w, assets/img/projekt-1-przeplyw.jpg 1536w" sizes="(max-width: 960px) 100vw, 920px" alt="Przepływ w Power Automate: nowa odpowiedź z formularza, utworzenie elementu na liście SharePoint i warunek wysyłający e-mail" width="1536" height="688" />
+      <div class="modal-body">
+        <div>
+          <p class="project-num">Projekt 01</p>
+          <h2 id="projekt-1-title">Automatyzacje w Power Automate</h2>
+        </div>
+        <ul class="tags" aria-label="Narzędzia"><li>Power Automate</li><li>Microsoft Forms</li><li>SharePoint</li><li>Outlook</li></ul>
+        <div class="pse-grid">
+          <div class="pse-block"><h3>Cel</h3><p>W fikcyjnej firmie zgłoszenia IT miały trafiać w jedno miejsce, a te pilne od razu do osoby, która je obsłuży.</p></div>
+          <div class="pse-block"><h3>Rozwiązanie</h3><p>Pracownik wypełnia formularz Microsoft Forms: dział, rodzaj problemu, priorytet i opis. Przepływ Power Automate po każdej odpowiedzi tworzy wpis na liście SharePoint ze statusem „Nowe” i datą zgłoszenia.</p></div>
+          <div class="pse-block"><h3>Efekt</h3><p>Nikt nie przepisuje zgłoszeń ręcznie, a przy priorytecie „Wysoki” od razu wychodzi e-mail z podsumowaniem. Przetestowałem to na liście 25 fikcyjnych zgłoszeń z 6 tygodni.</p></div>
+        </div>
+        <div>
+          <h3>Przebieg krok po kroku</h3>
+          <ol class="steps-list"><li>Wyzwalacz: nowa odpowiedź w formularzu.</li><li>Pobranie szczegółów odpowiedzi.</li><li>Utworzenie elementu na liście SharePoint (status „Nowe”, data).</li><li>Warunek: czy priorytet jest „Wysoki”?</li><li>Jeśli tak: e-mail z Outlooka z podsumowaniem zgłoszenia.</li></ol>
+        </div>
+        <figure class="modal-figure">
+          <img src="assets/img/projekt-1-lista.jpg" alt="Lista SharePoint „Zgłoszenia IT” z fikcyjnymi zgłoszeniami: dział, rodzaj problemu, priorytet, opis, status i data" width="1536" height="683" loading="lazy" />
+          <figcaption>Lista SharePoint z fikcyjnymi zgłoszeniami testowymi.</figcaption>
+        </figure>
+        <div>
+          <h3>Rola AI i moja weryfikacja</h3>
+          <p>Przepływ zbudowało AI (Claude) na moją prośbę. Moją rolą było sprawdzenie, czy działa poprawnie: wysyłałem testowe zgłoszenia i patrzyłem, czy wpis pojawia się na liście, śledziłem historię uruchomień i testowałem, czy e-mail przychodzi tylko przy priorytecie „Wysoki”.</p>
+        </div>
+        <div>
+          <h3>Drugi przepływ: zbudowany przeze mnie</h3>
+          <p>Po tym projekcie sam zbudowałem drugi przepływ, „Ankieta dla klientów”. Po nowej odpowiedzi w Microsoft Forms pobiera jej szczegóły, a warunek sprawdza odpowiedź na pytanie w ankiecie: przy „Tak” osoba, która wypełniła ankietę, dostaje e-mail z podziękowaniem, a przy innej odpowiedzi drugą, osobną wiadomość. Najtrudniej było ułożyć warunek. Nie wiedziałem, jak go ustawić, więc zajrzałem do przepływu zbudowanego wcześniej przez AI i na tym przykładzie ułożyłem własny. Przepływ uruchomił się 6 razy, za każdym razem poprawnie, w obu gałęziach.</p>
+        </div>
+        <figure class="modal-figure">
+          <img src="assets/img/projekt-1-ankieta.jpg" alt="Mój przepływ „Ankieta dla klientów” w Power Automate: nowa odpowiedź z formularza, pobranie szczegółów i warunek z dwiema gałęziami wysyłającymi e-maile" width="1062" height="590" loading="lazy" />
+          <figcaption>Mój przepływ „Ankieta dla klientów”: warunek z dwiema gałęziami. Zrzut z udanego uruchomienia testowego.</figcaption>
+        </figure>
+        <div class="project-actions">
+          <button class="btn btn-ghost" type="button" data-close>Zamknij</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="modal" id="projekt-2" aria-labelledby="projekt-2-title">
+      <button class="modal-close" type="button" data-close aria-label="Zamknij szczegóły projektu">✕</button>
+      <img class="media" src="assets/img/projekt-2-lawenda-800.jpg" srcset="assets/img/projekt-2-lawenda-800.jpg 800w, assets/img/projekt-2-lawenda.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Strona testowa salonu fryzjerskiego: duży nagłówek, przyciski „Umów wizytę” i „Zobacz cennik” oraz zdjęcie w kształcie kapsuły" width="1280" height="800" />
+      <div class="modal-body">
+        <div>
+          <p class="project-num">Projekt 05</p>
+          <h2 id="projekt-2-title">Strony dla salonów z ankiety</h2>
+        </div>
+        <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>HTML/CSS</li><li>JSON</li></ul>
+        <div class="pse-grid">
+          <div class="pse-block"><h3>Cel</h3><p>Szybko tworzyć lekkie, dostępne strony dla małych salonów (fryzjer, barber, kosmetyka) z umawianiem wizyt online.</p></div>
+          <div class="pse-block"><h3>Rozwiązanie</h3><p>Klient wypełnia ankietę w przeglądarce i pobiera plik z danymi. Spisałem zasady dla AI: jakość, wygląd na telefonie, dostępność i prywatność. Na tej podstawie Claude Code buduje stronę z kalendarzem wizyt.</p></div>
+          <div class="pse-block"><h3>Efekt</h3><p>Powstały 3 strony testowe, każda z innym motywem i działającym umawianiem wizyt, które można przejść do końca.</p></div>
+        </div>
+        <div>
+          <h3>Przebieg krok po kroku</h3>
+          <ol class="steps-list"><li>Klient wypełnia ankietę: usługi, ceny, godziny, zespół.</li><li>Ankieta zapisuje dane w pliku, a schemat sprawdza, czy niczego w nim nie brakuje.</li><li>AI buduje strony według moich zasad, każdą z innym motywem.</li><li>Osadzam kalendarz wizyt.</li><li>Sprawdzam stronę na telefonie i komputerze.</li></ol>
+        </div>
+        <div>
+          <h3>Rola AI i moja weryfikacja</h3>
+          <p>Kod pisze Claude Code. Ja ustalam zasady i odpowiadam za wygląd i spójność całości. Przed oddaniem sprawdzam każdą stronę na telefonie i pilnuję, żeby AI nie dopisało treści, których nie ma w danych klienta, np. cen, opinii czy godzin. Przykład: pierwsza wersja strony wyglądała generycznie, jak szablon. Wyłapałem to i dopracowałem ją razem z AI, korzystając z dodatkowych instrukcji i inspiracji z innych stron.</p>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-primary" href="https://szymonlesniak244.github.io/strony-salonow/">Zobacz strony salonów</a>
+          <a class="btn btn-ghost" href="https://github.com/szymonlesniak244/strony-salonow/blob/main/ZASADY-DLA-AI.md">Zasady dla AI</a>
+          <a class="btn btn-ghost" href="https://github.com/szymonlesniak244/strony-salonow">Kod na GitHubie</a>
+          <button class="btn btn-ghost" type="button" data-close>Zamknij</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="modal" id="projekt-orczykapp" aria-labelledby="projekt-orczykapp-title">
+      <button class="modal-close" type="button" data-close aria-label="Zamknij szczegóły projektu">✕</button>
+      <img class="media" src="assets/img/projekt-orczykapp-800.jpg" srcset="assets/img/projekt-orczykapp-800.jpg 800w, assets/img/projekt-orczykapp.jpg 1280w" sizes="(max-width: 960px) 100vw, 920px" alt="Zapis na lekcję w fikcyjnej szkółce narciarskiej: liczba osób, narty lub snowboard, rok urodzenia i poziom jazdy" width="1280" height="800" loading="lazy" />
+      <div class="modal-body">
+        <div>
+          <p class="project-num">Projekt 04</p>
+          <h2 id="projekt-orczykapp-title">OrczykApp: zapisy na lekcje w szkółkach narciarskich</h2>
+        </div>
+        <ul class="tags" aria-label="Narzędzia"><li>Claude Code</li><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Resend</li><li>SMSAPI</li><li>Vercel</li></ul>
+        <div class="pse-grid">
+          <div class="pse-block"><h3>Cel</h3><p>Ułatwić małym szkółkom narciarskim zapisy na lekcje. Znam je od środka, bo od 2023 roku pracuję jako instruktor narciarstwa.</p></div>
+          <div class="pse-block"><h3>Rozwiązanie</h3><p>Klient podaje, kto jedzie: wiek i poziom jazdy od 0 do 5. System pokazuje tylko lekcje, które do niego pasują. Szkółka ma panel z kalendarzem, obecnością i kontami instruktorów.</p></div>
+          <div class="pse-block"><h3>Efekt</h3><p>System działa publicznie na fikcyjnej szkółce demo. Przypomnienia e-mail i SMS z prośbą o potwierdzenie przyjazdu wychodzą automatycznie.</p></div>
+        </div>
+        <div>
+          <h3>Co już działa</h3>
+          <ol class="steps-list"><li>Zapis kilku osób naraz, na nartach albo snowboardzie, z doborem lekcji do poziomu jazdy.</li><li>Automatyczne przypomnienia e-mail i SMS z prośbą o potwierdzenie przyjazdu.</li><li>Panel szkółki z kalendarzem, listą obecności i kontami instruktorów.</li><li>Przycisk na stronę szkółki i kod QR, który prowadzi prosto do formularza.</li><li>Wersja angielska stron, e-maili i SMS-ów dla klientów z zagranicy.</li></ol>
+        </div>
+        <div>
+          <h3>Rola AI i moja weryfikacja</h3>
+          <p>Kod pisze Claude Code. Ja ustalam, jak mają działać zapisy, bo znam je z pracy na stoku, testuję każdą część i zgłaszam poprawki. Przykład: SMS-y kosztują, więc system wysyła najwyżej jeden SMS dziennie na numer, a szkółka sama wybiera porę przypomnienia: dzień wcześniej albo rano w dniu lekcji.</p>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-primary" href="https://orczykapp.vercel.app/szkolka-narciarska-przykladowa/rezerwacja">Zapisz się na testową lekcję</a>
+          <a class="btn btn-ghost" href="https://orczykapp.vercel.app">Strona projektu</a>
+          <button class="btn btn-ghost" type="button" data-close>Zamknij</button>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span data-year>2026</span> Szymon Leśniak</p>
+        <nav class="footer-links" aria-label="Stopka">
+          <a href="projekty.html">Projekty</a>
+          <a href="index.html#kontakt">Kontakt</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
